@@ -1,0 +1,79 @@
+{
+  "generatedAt": "2026-12-19T10:51:09.343Z",
+  "sources": {
+    "ncs": {
+      "id": "ncs",
+      "name": "National Career Service (NCS) — Official Report Dashboard",
+      "publisher": "Ministry of Labour & Employment, Government of India",
+      "originalUrl": "https://ncs.gov.in/NCSReportDashboard",
+      "bundleUrl": "https://ncs.gov.in/main-NPM7IKS6.js",
+      "lastUpdated": "Fri, 18 Dec 2026 09:37:46 GMT",
+      "coverage": "37 Indian States/UTs across FY 2015-16 to FY 2026-2027 (Jobseeker Registered, Active Jobseekers, Vacancies, Active Employers)",
+      "license": "Government of India Portal Public Dashboard (Static Official Snapshot; not a live API)",
+      "localFile": "/data/ncs_report_dashboard.csv",
+      "format": "CSV",
+      "recordCount": 153,
+      "summaryTotals": [
+        {
+          "title": "Jobseeker Details",
+          "rows": [
+            {
+              "label": "Jobseeker Registered",
+              "value": "66,463,394"
+            },
+            {
+              "label": "Active Jobseekers",
+              "value": "28,980,392"
+            }
+          ]
+        },
+        {
+          "title": "Vacancy Details",
+          "rows": [
+            {
+              "label": "Vacancies",
+              "value": "100,574,483"
+            }
+          ]
+        },
+        {
+          "title": "Employers",
+          "rows": [
+            {
+              "label": "Active Employers",
+              "value": "5,894,468"
+            }
+          ]
+        }
+      ]
+    },
+    "onet": {
+      "id": "onet",
+      "name": "O*NET 31.1 Database (Occupation Data, Essential Skills, Software Skills)",
+      "publisher": "U.S. Department of Labor, Employment and Training Administration (USDOL/ETA)",
+      "originalUrl": "https://www.onetcenter.org/database.html",
+      "lastUpdated": "Tue, 15 Dec 2026 05:13:44 GMT",
+      "coverage": "1016 O*NET-SOC occupations, 18200 essential skill ratings, 31821 software/technology skill entries",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "localFiles": {
+        "occupations": "/data/onet_occupation_data.csv",
+        "essentialSkills": "/data/onet_essential_skills.csv",
+        "softwareSkills": "/data/onet_software_skills.csv"
+      },
+      "format": "CSV",
+      "recordCount": 51037
+    },
+    "indiaJobs": {
+      "id": "indiaJobs",
+      "name": "Naukri India Job Postings Dataset (muhammetakkurt/naukri-jobs-dataset)",
+      "publisher": "Hugging Face Hub (scraped from Naukri.com)",
+      "originalUrl": "https://huggingface.co/datasets/muhammetakkurt/naukri-jobs-dataset",
+      "lastUpdated": "2024-12-24T11:56:58.000Z",
+      "coverage": "3000 deduplicated real Indian tech job postings (sampled from naukri_data_scientist.jsonl & naukri_software_engineer.jsonl) with title, company, location, salary, experience & required skills",
+      "license": "Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0)",
+      "localFile": "/data/india_naukri_jobs.jsonl",
+      "format": "JSONL",
+      "recordCount": 3000
+    }
+  }
+}
